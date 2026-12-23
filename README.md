@@ -9,7 +9,7 @@
 </p>
 
 <h1 align="center">
-    {COURSE_EMOJI} {COURSE_NAME_IN_ENGLISH}
+    🕵️ OpenHack: Find vulnerabilities in your apps with AI
 </h1>
 
 <p align="center">
@@ -18,10 +18,13 @@
 </p>
 
 <p align="center">
-    {COURSE_SUMMARY_IN_ENGLISH}
+    Find vulnerabilities in your codebase and in your running web app with AI agents before anyone else does.
 </p>
 
 <p align="center">
-  <a href="https://github.com/CodelyTV/{REPOSITORY_NAME}/stargazers">Stars are welcome 😊</a><br><br>
+  <a href="https://github.com/CodelyTV/openhack-course/stargazers">Stars are welcome 😊</a><br><br>
   Course (Spanish): <a href="{COURSE_URL}">{COURSE_NAME_IN_SPANISH}</a>
 </p>
+
+> [!CAUTION]
+> The apps in this repository contain vulnerabilities on purpose. Run them only on your machine and never deploy them.
