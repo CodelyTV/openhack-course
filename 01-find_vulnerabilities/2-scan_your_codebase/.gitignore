@@ -4,3 +4,4 @@ coverage
 dist
 *.tsbuildinfo
 next-env.d.ts
+public/products/load-product-*.jpg

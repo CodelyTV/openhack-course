@@ -11,3 +11,4 @@ db:
 	npm run db:wait
 	npm run db:schema
 	npm run db:seed
+	npm run db:seed:load
