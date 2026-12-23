@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-    Find vulnerabilities in your codebase and in your running web app with AI agents before anyone else does.
+    Find vulnerabilities in your codebase with AI agents before anyone else does.
 </p>
 
 <p align="center">
