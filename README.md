@@ -9,7 +9,7 @@
 </p>
 
 <h1 align="center">
-    🕵️ OpenHack: Find vulnerabilities in your apps with AI
+    🔓 OpenHack: Find vulnerabilities in your apps with AI
 </h1>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="https://github.com/CodelyTV/openhack-course/stargazers">Stars are welcome 😊</a><br><br>
-  Course (Spanish): <a href="{COURSE_URL}">{COURSE_NAME_IN_SPANISH}</a>
+  Course (Spanish): <a href="https://codely.com/cursos/openhack-encuentra-vulnerabilidades-en-tus-aplicaciones-con-ia-0h4k">OpenHack: Encuentra vulnerabilidades en tus aplicaciones con IA</a>
 </p>
 
 > [!CAUTION]
